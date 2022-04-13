@@ -5,5 +5,5 @@ In this project, we use a thermal camera to identify human hands, according to d
 The application is on Raspberry Pi 4b, the sensor we use is Melexis MLX90640 IR Array, the sensor communicates in I2C bus, the light bulb we use is Philips Hue White Filament Regular A60 LED.
 
 Developed by Xiangmin Xu，Haiyang You> 
-* Software
+* 
 * Hardware
