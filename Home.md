@@ -1,6 +1,20 @@
 <div align="center">
 <img src="https://github.com/Maripoforest/GestureHueLight/blob/main/logo.png" width="200px"  div al ign=center>
 
-*
-Welcome to the GestureHueLight wiki!
+# Welcome to the GestureHueLight Wiki!
 
+### This is the Wiki page of Gesture Hue Light app, here will we introduce the features, hard&software requirements and user manual of our project.
+
+<div align="left">
+
+Guide To:
+* [Home Page]()
+* 
+
+
+
+Contributors:
+
+* Xiangmin XU(2710376) / Maripoforest
+* Haiyang YOU(2627096) / rhythm232
+* Jiyuan HE(2682781) / Hjyyjh
