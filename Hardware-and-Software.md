@@ -14,4 +14,7 @@ The hardware we use includes:
 
 **I2C** Protocol for camera data transmission.
 
+[**Qt**](https://www.qt.io/) for sensor UI.
+
+[**cmake**](https://cmake.org/) for build, test and package.
 
