@@ -8,8 +8,8 @@
 <div align="left">
 
 Guide To:
-* [Home Page]()
-* 
+* [Home Page](https://github.com/Maripoforest/GestureHueLight/wiki)
+* [Hardware and Software]()
 
 
 
