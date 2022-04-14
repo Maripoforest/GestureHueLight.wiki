@@ -9,8 +9,9 @@
 
 Guide To:
 * [Home Page](https://github.com/Maripoforest/GestureHueLight/wiki)
-* [Hardware and Software]()
-
+* [Introduction](https://github.com/Maripoforest/GestureHueLight/wiki/Introduction)
+* [Hardware and Software](https://github.com/Maripoforest/GestureHueLight/wiki/Hardware-and-Software)
+* [How to Use](https://github.com/Maripoforest/GestureHueLight/wiki/How-to-Use)
 
 
 Contributors:
