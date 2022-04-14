@@ -23,6 +23,9 @@ They have very good developer supportance. Widely used, and very reliable.
 Three. Increase, decrease and turn off.
 
 ### What do I need to run this app ?
-Please see in []
+Please see in [Hardware and Software](https://github.com/Maripoforest/GestureHueLight/wiki/Hardware-and-Software)
+
+### How to use this app ?
+Please see in [How to Use](https://github.com/Maripoforest/GestureHueLight/wiki/How-to-Use)
 
 
