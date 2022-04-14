@@ -11,7 +11,7 @@ In this project, we use a thermal camera to identify human hands, according to d
 The camera we use is a thermal camera, it catches the temperature of the object in its viewfinder, we verify the hand object by a temperature signal around 30-34 degrees. Once we recognize an object to be human hand, and in a controlling gesture, we send controlling signal via WiFi to our smart light bulb, to change the brightness of it. 
 
 
-## Some FAQ:
+## Other FAQ:
 ### Why the thermal camera ?
 Thermal cameras are indeed more expensive than normal webcams, but this is a scene where the camera acts as a light switch. 
 Most of the time, we turn on the lights when natural light is not enough or in complete darkness, gesture recognition algorithms don't work  so well in the dark, but thermal cameras remains as reliable as in daytime.
