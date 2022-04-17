@@ -17,5 +17,8 @@ Guide To:
 Contributors:
 
 * Xiangmin XU(2710376) / Maripoforest
+** Responsible for mlx90640 driver, event-driven programming and Hue control, also wrapped the cURL methods with Jiyuan He.
 * Haiyang YOU(2627096) / rhythm232
+** Responsible for QT design, gesture recognition design, and callBack interface event.
 * Jiyuan HE(2682781) / Hjyyjh
+** Responsible for cURL methods.
