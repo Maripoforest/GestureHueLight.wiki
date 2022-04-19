@@ -2,7 +2,7 @@
 **IMPORTANT** 
 1. This project has dependencies on [cURL](https://github.com/curl/curl.git). To build cURL, we need the OPENSSL developer kit and curl lib:
 ```
-sudo apt-get install libssl-dev
+sudo apt-get install libssl-dev libcurl4-openssl-dev
 sudo apt install curl
 ```
 
