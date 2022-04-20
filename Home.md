@@ -20,5 +20,5 @@ Contributors:
   * Responsible for mlx90640 driver, event-driven programming and Hue control, cURL-Hue interface wrapping.
 * Haiyang YOU(2627096) / [rhythm232](https://github.com/rhythm232)
   * Responsible for QT design, gesture recognition design, and callBack interface event.
-* Jiyuan HE(2682781) / [Hjyyjh](https://github.com/Hjyyjh) & Yilin Zhong(2357847Z)
-  * Responsible for cURL methods.
+* Jiyuan HE(2682781) / [Hjyyjh](https://github.com/Hjyyjh) & Yilin Zhong(2357847Z) [ZhYilin](https://github.com/ZhYilin)
+  * Responsible for cURL methods, build the camera box.
