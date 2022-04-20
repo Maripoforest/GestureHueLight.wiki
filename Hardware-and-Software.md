@@ -39,5 +39,5 @@ The PCB is fixed on the bottom plate, then the pins are soldered on the PCB, the
 # Work Flow
 Pi has very fast processing speed as an embedded system, which our MLX90640 camera is connected with via I2C bus. The camera, in default mode, works at 4Hz sampling rate. We use event driven methods for the camera driver, after mlx90640->start(), everything initializes, and will start the mlx90640->run() loop, once the data of a full frame is collected in run(), the Qt callBack mywidget->hasValue(float*) will be triggered.
 
-In Qt event hasValue(float*), 
+In Qt event hasValue(float*), the object in the MLX90640 camera will be checked if it is a human part object by detecting if the temperature is between 30-40 Celsius degrees, than we do some pixel math and position calculation of the object to see if it is a controlling signal, note that no machine learning is used during the gesture recognition. If a controlling signal is confirmed, then a new thread of Hue json HTTP command will be allocated to control the Hue bulb wirelessly.
 
