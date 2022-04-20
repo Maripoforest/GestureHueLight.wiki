@@ -15,7 +15,8 @@ Full-wireless controlled light bulb.
 <p align="left">
 <img src="https://github.com/Maripoforest/GestureHueLight/blob/20-license-haiyang/hardware.svg" width="500" height="500">
 
-[**Camera Box**]
+**Camera Box**
+
 This is the simulation of the camera part, which can fix the camera on the plane to reduce the wrong judgment caused by hardware movement.
 The PCB is fixed on the bottom plate, then the pins are soldered on the PCB, the DuPont wire is connected, and the other end is connected to the Raspberry Pi.
 <p align="left">
