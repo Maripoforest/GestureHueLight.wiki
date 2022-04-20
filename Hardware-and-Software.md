@@ -11,7 +11,18 @@ Full-wireless controlled light bulb.
 
 [**MLX90640 Thermal Camera**](https://shop.pimoroni.com/products/mlx90640-thermal-camera-breakout) as input device.
 
-32*24 pixels thermal camera, samples at 0.5 - 64 Hz.
+32*24 pixels thermal camera, samples at 0.5 - 64 Hz. Camera connection:
+<p align="left">
+<img src="https://github.com/Maripoforest/GestureHueLight/blob/20-license-haiyang/hardware.svg" width="500" height="500">
+
+[**Camera Box**]
+This is the simulation of the camera part, which can fix the camera on the plane to reduce the wrong judgment caused by hardware movement.
+The PCB is fixed on the bottom plate, then the pins are soldered on the PCB, the DuPont wire is connected, and the other end is connected to the Raspberry Pi.
+<p align="left">
+<img src="https://user-images.githubusercontent.com/54718648/164205056-f7d400b7-a6ca-442f-baf2-93ae15d35e4f.png" width="200" height="200">
+<img src="https://user-images.githubusercontent.com/54718648/164205138-be7ddbe1-34d0-41db-a206-33604e547bdb.png" width="200" height="200">
+<img src="https://user-images.githubusercontent.com/54718648/164205187-21d6f371-1c66-4fa3-a5e6-1915ffc2aab6.png" width="200" height="200"'>
+<img src="https://user-images.githubusercontent.com/54718648/164205249-45065df7-499d-4b8f-a1c3-53e1a37304a9.png" width="200" height="200">
 
 # Software Prerequisite
 [**Raspberry Pi OS**](https://www.raspberrypi.com/software/) for the whole application, simple Hue communication functions can be also compiled and run on Ubuntu (Tested on Ubuntu 20.04).
